@@ -33,14 +33,14 @@ $ echo "About me"
 
 ```bash
 $ echo "Daily Reflection"
-Technology is a useful servant but a dangerous master.
+Innovation distinguishes between a leader and a follower.
 
-— Christian Lous Lange
+— Steve Jobs
 ```
 
 ---
 
-<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Mon Nov 30 09:25:28 PM -03 2026</i></sub>
+<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Wed Dec 02 06:31:27 AM -03 2026</i></sub>
 
 <!-- <details>
 <summary>More details</summary>
