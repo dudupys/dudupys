@@ -33,14 +33,14 @@ $ echo "About me"
 
 ```bash
 $ echo "Daily Reflection"
-Anyone can write code that a computer can understand. Good programmers write code that humans understand.
+First, solve the problem. Then, write the code.
 
-— Martin Fowler
+— John Johnson
 ```
 
 ---
 
-<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Fri Dec 18 01:57:38 PM -03 2026</i></sub>
+<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Fri Dec 18 11:46:17 PM -03 2026</i></sub>
 
 <!-- <details>
 <summary>More details</summary>
