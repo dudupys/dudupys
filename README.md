@@ -33,14 +33,14 @@ $ echo "About me"
 
 ```bash
 $ echo "Daily Reflection"
-Show me your code and conceal your data structures, and I shall continue to be mystified. Show me your data structures, and I won't need your code.
+First, solve the problem. Then, write the code.
 
-— David L. Parnas
+— John Johnson
 ```
 
 ---
 
-<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Thu Dec 31 04:07:18 PM -03 2026</i></sub>
+<sub><i>Generated automatically using [dudupys/github-readme-terminal](https://github.com/dudupys/github-readme-terminal) on Fri Jan 01 01:09:17 AM -03 2027</i></sub>
 
 <!-- <details>
 <summary>More details</summary>
